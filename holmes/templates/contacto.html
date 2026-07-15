@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+<!-- Aca va el contenido propio de la seccion de contacto -->
+{% block contenido %}
+<!-- La misma cajita con el estilo que usamos en las demas paginas -->
+<div class="seccion-sherlock">
+    <h1>Contratar al Detective Consultor</h1>
+    <p>Si la policía de Scotland Yard ha fallado de nuevo y se encuentra desesperado, envíe su telegrama. Mi tarifa es fija, a menos que el caso me resulte lo suficientemente fascinante como para trabajar gratis.</p>
+    
+    <!-- Lista comun y corriente con los datos -->
+    <ul>
+        <li><strong>Dirección:</strong> 221B Baker Street, Londres.</li>
+        <li><strong>Telégrafo:</strong> HOLMES-221B</li>
+        <li><strong>Disponibilidad:</strong> Absténgase de molestar durante las mañanas cuando toco el violín.</li>
+    </ul>
+
+    <!-- Boton con la clase que activa el alert de JavaScript -->
+    <button class="btn-pista">✉️ Enviar telegrama urgente</button>
+</div>
+{% endblock %}

@@ -1,0 +1,21 @@
+<!-- Usamos la plantilla base para no tener que armar todo el diseño de nuevo -->
+{% extends 'base.html' %}
+
+<!-- Aca metemos el contenido especifico de esta pestaña -->
+{% block contenido %}
+<!-- Usamos la clase del CSS para darle el estilo de papel viejo -->
+<div class="seccion-sherlock">
+    <h1>Archivos de Casos Abiertos</h1>
+    <p>Estos son algunos de los expedientes más intrigantes de mi carrera:</p>
+    
+    <!-- Lista comun con los casos (usando strong para las negritas) -->
+    <ul>
+        <li><strong>Estudio en Escarlata:</strong> El caso que inició mi colaboración con el Dr. Watson y un asesinato rodeado de venganza.</li>
+        <li><strong>El Sabueso de los Baskerville:</strong> Una antigua y aterradora maldición familiar en los oscuros páramos de Dartmoor.</li>
+        <li><strong>Escándalo en Bohemia:</strong> El peculiar incidente en el que fui superado por el ingenio de Irene Adler, a quien siempre recordaré como <em>La Mujer</em>.</li>
+    </ul>
+
+    <!-- Boton con la clase que activa el alert de JavaScript -->
+    <button class="btn-pista">Revisar los telegramas urgentes</button>
+</div>
+{% endblock %}

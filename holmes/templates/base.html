@@ -1,0 +1,38 @@
+<!-- Molde base para no repetir codigo en cada pagina -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Archivo Holmes</title>
+    
+    <!-- Cargamos la carpeta static para poder usar CSS y JS -->
+    {% load static %}
+    
+    <!-- Conectamos el diseño CSS -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <!-- Barra de navegacion que va a aparecer arriba en todas las vistas -->
+    <nav class="pestañas">
+        <a href="{% url 'inicio' %}">221B Baker St. (Inicio)</a>
+        <a href="{% url 'sobre' %}">El Detective</a>
+        <a href="{% url 'casos' %}">Archivos de Casos</a>
+        <a href="{% url 'palacio' %}">Palacio de la Memoria</a>
+        <a href="{% url 'contacto' %}">Contratar al Detective</a> 
+    </nav>
+    
+    <!-- Aca es donde se va a meter el contenido de inicio, casos, etc -->
+    <main>
+        {% block contenido %}
+        {% endblock %}
+    </main>
+
+    <!-- Pie de pagina general -->
+    <footer style="background-color: #4e342e; color: #efebe9; text-align: center; padding: 15px; margin-top: 40px; border-top: 4px solid #3e2723;">
+        <p>&copy; 2026 - Archivos del 221B Baker Street. Todos los derechos reservados al Dr. John H. Watson.</p>
+    </footer>
+
+    <!-- Conectamos el script para que funcione la alerta de los botones -->
+    <script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>

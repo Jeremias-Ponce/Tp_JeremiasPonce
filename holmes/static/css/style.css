@@ -1,0 +1,67 @@
+/* Configuracion general de la pagina y solucion para que el footer quede abajo */
+body {
+    font-family: 'Georgia', serif; 
+    background-color: #d7ccc8; 
+    color: #3e2723; 
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Esto hace que el contenido principal ocupe todo el espacio sobrante y tire el footer al fondo */
+main {
+    flex-grow: 1; 
+}
+
+/* Estilos de la caja de la barra de navegacion (navbar) */
+.pestañas {
+    background-color: #4e342e; 
+    padding: 15px;
+    text-align: center;
+    border-bottom: 4px solid #3e2723;
+}
+
+/* Como se ven los links dentro de la barra */
+.pestañas a {
+    color: #efebe9;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    font-size: 1.1em;
+    letter-spacing: 1px;
+}
+
+/* Efecto para que el link cambie a un color al pasar el mouse */
+.pestañas a:hover {
+    color: #ffcc80; 
+}
+
+/* La cajita central tipo papel viejo donde va la info de cada pagina */
+.seccion-sherlock {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: #efebe9;
+    border: 1px solid #8d6e63;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3); 
+}
+
+/* Estetica de los botones de las pistas */
+.btn-pista {
+    padding: 12px 20px;
+    background-color: #3e2723;
+    color: #efebe9;
+    border: 2px solid #4e342e;
+    cursor: pointer; 
+    font-family: 'Georgia', serif;
+    font-weight: bold;
+    font-size: 1em;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+/* El boton se oscurece un toque cuando le pasas el mouse por encima */
+.btn-pista:hover {
+    background-color: #5d4037;
